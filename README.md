@@ -1,27 +1,27 @@
-# Hi, I'm Phearun Po
+# Phearun Po
 
-Welcome to my GitHub profile. This is my personal space for software projects, experiments, and continuous learning.
+**Software Engineer | Artificial Intelligence**
 
-## About Me
-
-- Building personal software projects and sharpening my engineering skills
-- Exploring new tools, frameworks, and developer workflows
-- Focused on writing clean, practical, and maintainable code
-- Contact: **phearunpo101@gmail.com**
-
-## Tech & Tools
-
-- Git
-- GitHub
-- VS Code
-
-## Goals
-
-- [x] Set up personal GitHub account & SSH key (`phearunpo101`)
-- [x] Create GitHub Profile README (`phearunpo101/phearunpo101`)
-- [ ] Customize tech stack & links
-- [ ] Pin first personal project repository
+Software engineer focused on building reliable, scalable web applications and exploring Artificial Intelligence. Committed to writing clean, maintainable code and solving practical engineering problems across the full stack.
 
 ---
 
-*Thanks for stopping by.*
+## Focus Areas
+
+- **Software Engineering:** Designing modular, maintainable systems with strong computer science fundamentals.
+- **Full-Stack Web Development:** Developing responsive frontend interfaces and robust backend services backed by relational databases.
+- **Artificial Intelligence:** Exploring AI concepts, algorithms, and practical applications in software systems.
+
+## Technical Skills
+
+| Category | Technologies |
+| --- | --- |
+| **Languages** | C, C++, Python, Java |
+| **Frontend** | HTML, CSS, JavaScript, React.js |
+| **Backend** | PHP, Laravel |
+| **Databases** | MySQL, PostgreSQL |
+| **Tools** | Git, GitHub, VS Code |
+
+## Contact
+
+- **Email:** [phearunpo101@gmail.com](mailto:phearunpo101@gmail.com)
